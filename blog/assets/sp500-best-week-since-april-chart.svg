@@ -1,0 +1,14 @@
+<svg viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+<rect width="1000" height="520" fill="#0b1221"/>
+<text x="40" y="36" fill="#e2e8f0" font-size="22" font-weight="600">Weekly change, week ended Friday November 27, 2026</text>
+<line x1="40" y1="440" x2="960" y2="440" stroke="#64748b" stroke-width="1.5"/>
+<rect x="120" y="118.4" width="170" height="321.6" fill="#0ecb81"/>
+<text x="205" y="106.4" fill="#e2e8f0" font-size="24" font-weight="700" text-anchor="middle">+6.7%</text>
+<text x="205" y="480" fill="#e2e8f0" font-size="20" text-anchor="middle">Nasdaq Comp.</text>
+<rect x="390" y="171.2" width="170" height="268.8" fill="#0ecb81"/>
+<text x="475" y="159.2" fill="#e2e8f0" font-size="24" font-weight="700" text-anchor="middle">+5.6%</text>
+<text x="475" y="480" fill="#e2e8f0" font-size="20" text-anchor="middle">S&amp;P 500</text>
+<rect x="660" y="176.0" width="170" height="264.0" fill="#0ecb81"/>
+<text x="745" y="164.0" fill="#e2e8f0" font-size="24" font-weight="700" text-anchor="middle">+5.5%</text>
+<text x="745" y="480" fill="#e2e8f0" font-size="20" text-anchor="middle">Dow</text>
+</svg>
