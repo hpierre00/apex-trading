@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="Closing percentage changes on Friday, December 4, 2026">
+  <rect width="1000" height="520" fill="#0b1221"/>
+  <text x="30" y="44" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Friday close: indexes and key movers</text>
+  <text x="30" y="70" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#64748b">Percent change, December 4, 2026</text>
+  <line x1="640" y1="90" x2="640" y2="470" stroke="#1e2d45" stroke-width="2"/>
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16">
+    <text x="30" y="130" fill="#e2e8f0">Dow</text>
+    <rect x="598.4" y="112" width="41.6" height="26" fill="#f6465d"/>
+    <text x="652" y="131" fill="#e2e8f0" font-weight="700">-0.8%</text>
+
+    <text x="30" y="176" fill="#e2e8f0">S&amp;P 500</text>
+    <rect x="589" y="158" width="51" height="26" fill="#f6465d"/>
+    <text x="652" y="177" fill="#e2e8f0" font-weight="700">-1.5%</text>
+
+    <text x="30" y="222" fill="#e2e8f0">Nasdaq Composite</text>
+    <rect x="558.4" y="204" width="81.6" height="26" fill="#f6465d"/>
+    <text x="652" y="223" fill="#e2e8f0" font-weight="700">-2.4%</text>
+
+    <text x="30" y="268" fill="#e2e8f0">Nvidia</text>
+    <rect x="374.8" y="250" width="265.2" height="26" fill="#f6465d"/>
+    <text x="652" y="269" fill="#e2e8f0" font-weight="700">-7.8%</text>
+
+    <text x="30" y="314" fill="#e2e8f0">Broadcom</text>
+    <rect x="371.4" y="296" width="268.6" height="26" fill="#f6465d"/>
+    <text x="652" y="315" fill="#e2e8f0" font-weight="700">-7.9%</text>
+
+    <text x="30" y="360" fill="#e2e8f0">AMD</text>
+    <rect x="368" y="342" width="272" height="26" fill="#f6465d"/>
+    <text x="652" y="361" fill="#e2e8f0" font-weight="700">-8.0%</text>
+
+    <text x="30" y="406" fill="#e2e8f0">CoreWeave</text>
+    <rect x="225.2" y="388" width="414.8" height="26" fill="#f6465d"/>
+    <text x="652" y="407" fill="#e2e8f0" font-weight="700">-12.2%</text>
+
+    <text x="30" y="452" fill="#e2e8f0">Ulta Beauty</text>
+    <rect x="640" y="434" width="200.6" height="26" fill="#0ecb81"/>
+    <text x="852" y="453" fill="#e2e8f0" font-weight="700">+5.9%</text>
+  </g>
+  <text x="30" y="500" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#64748b">Source: Associated Press (Stan Choe), closing figures. Tradolux Desk.</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Nasdaq Falls 2.4% as AI Selloff Erases Weekly Gain">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1221"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <g fill="none" stroke="#0ecb81" stroke-opacity="0.16" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="700,620 790,560 860,585 950,470 1030,500 1120,360 1200,300"/>
+    <polyline points="740,660 830,610 900,630 990,530 1070,550 1160,430 1240,380" stroke-opacity="0.08"/>
+  </g>
+  <text x="80" y="290" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="72" font-weight="800" fill="#f5a623">Nasdaq Falls 2.4% as AI</text>
+  <text x="80" y="378" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="72" font-weight="800" fill="#f5a623">Selloff Erases Weekly Gain</text>
+  <text x="80" y="452" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="500" fill="#0ecb81">Nvidia falls 7.8% as payrolls shrink by 6,000</text>
+</svg>
