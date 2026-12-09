@@ -1,0 +1,22 @@
+<svg viewBox="0 0 900 480" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+<rect width="900" height="480" fill="#0b1221"/>
+<text x="450" y="40" fill="#e2e8f0" font-size="20" text-anchor="middle">Major US index daily moves, Dec 7 and Dec 8, 2026</text>
+<line x1="60" y1="230" x2="860" y2="230" stroke="#e2e8f0" stroke-opacity="0.6"/>
+<rect x="120" y="230.0" width="80" height="60.3" fill="#f5a623"/>
+<text x="160" y="312.3" fill="#e2e8f0" font-size="16" text-anchor="middle">-0.67%</text>
+<rect x="180" y="173.3" width="80" height="56.7" fill="#0ecb81"/>
+<text x="220" y="163.3" fill="#e2e8f0" font-size="16" text-anchor="middle">+0.63%</text>
+<text x="170" y="460" fill="#e2e8f0" font-size="18" text-anchor="middle">Dow</text>
+<rect x="400" y="230.0" width="80" height="91.8" fill="#f5a623"/>
+<text x="440" y="343.8" fill="#e2e8f0" font-size="16" text-anchor="middle">-1.02%</text>
+<rect x="460" y="186.8" width="80" height="43.2" fill="#0ecb81"/>
+<text x="500" y="176.8" fill="#e2e8f0" font-size="16" text-anchor="middle">+0.48%</text>
+<text x="450" y="460" fill="#e2e8f0" font-size="18" text-anchor="middle">S&amp;P 500</text>
+<rect x="680" y="230.0" width="80" height="134.1" fill="#f5a623"/>
+<text x="720" y="386.1" fill="#e2e8f0" font-size="16" text-anchor="middle">-1.49%</text>
+<rect x="740" y="154.4" width="80" height="75.6" fill="#0ecb81"/>
+<text x="780" y="144.4" fill="#e2e8f0" font-size="16" text-anchor="middle">+0.84%</text>
+<text x="730" y="460" fill="#e2e8f0" font-size="18" text-anchor="middle">Nasdaq Comp.</text>
+<rect x="70" y="60" width="16" height="16" fill="#f5a623"/><text x="94" y="73" fill="#e2e8f0" font-size="15">Mon Dec 7</text>
+<rect x="70" y="86" width="16" height="16" fill="#0ecb81"/><text x="94" y="99" fill="#e2e8f0" font-size="15">Tue Dec 8</text>
+</svg>
