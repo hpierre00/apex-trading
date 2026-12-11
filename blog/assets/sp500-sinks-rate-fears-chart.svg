@@ -1,0 +1,38 @@
+<svg viewBox="0 0 760 420" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="13">
+<rect width="760" height="420" fill="#0b1221"/>
+<text x="30" y="32" fill="#f5a623" font-size="17" font-weight="700">Thursday, Dec. 10, 2026: one-day moves</text>
+<line x1="260" y1="52" x2="260" y2="372" stroke="#1e2d45" stroke-width="1"/>
+<text x="260" y="392" fill="#e2e8f0" text-anchor="middle" font-size="12">-12%</text>
+<line x1="380" y1="52" x2="380" y2="372" stroke="#1e2d45" stroke-width="1"/>
+<text x="380" y="392" fill="#e2e8f0" text-anchor="middle" font-size="12">-8%</text>
+<line x1="500" y1="52" x2="500" y2="372" stroke="#1e2d45" stroke-width="1"/>
+<text x="500" y="392" fill="#e2e8f0" text-anchor="middle" font-size="12">-4%</text>
+<line x1="620" y1="52" x2="620" y2="372" stroke="#64748b" stroke-width="1"/>
+<text x="620" y="392" fill="#e2e8f0" text-anchor="middle" font-size="12">0%</text>
+<line x1="680" y1="52" x2="680" y2="372" stroke="#1e2d45" stroke-width="1"/>
+<text x="680" y="392" fill="#e2e8f0" text-anchor="middle" font-size="12">2%</text>
+<rect x="620" y="64" width="60" height="26" fill="#0ecb81"/>
+<text x="190" y="82" fill="#e2e8f0" text-anchor="end">Broadcom</text>
+<text x="688" y="82" fill="#e2e8f0" text-anchor="start" font-weight="700">+2.0%</text>
+<rect x="533" y="102" width="87" height="26" fill="#f6465d"/>
+<text x="190" y="120" fill="#e2e8f0" text-anchor="end">S&amp;P 500</text>
+<text x="525" y="120" fill="#e2e8f0" text-anchor="end" font-weight="700">-2.9%</text>
+<rect x="530" y="140" width="90" height="26" fill="#f6465d"/>
+<text x="190" y="158" fill="#e2e8f0" text-anchor="end">Nasdaq Composite</text>
+<text x="522" y="158" fill="#e2e8f0" text-anchor="end" font-weight="700">-3.0%</text>
+<rect x="527" y="178" width="93" height="26" fill="#f6465d"/>
+<text x="190" y="196" fill="#e2e8f0" text-anchor="end">Dow Jones Industrial Avg.</text>
+<text x="519" y="196" fill="#e2e8f0" text-anchor="end" font-weight="700">-3.1%</text>
+<rect x="491" y="216" width="129" height="26" fill="#f6465d"/>
+<text x="190" y="234" fill="#e2e8f0" text-anchor="end">Lennar</text>
+<text x="483" y="234" fill="#e2e8f0" text-anchor="end" font-weight="700">-4.3%</text>
+<rect x="455" y="254" width="165" height="26" fill="#f6465d"/>
+<text x="190" y="272" fill="#e2e8f0" text-anchor="end">Nvidia</text>
+<text x="447" y="272" fill="#e2e8f0" text-anchor="end" font-weight="700">-5.5%</text>
+<rect x="419" y="292" width="201" height="26" fill="#f6465d"/>
+<text x="190" y="310" fill="#e2e8f0" text-anchor="end">Builders FirstSource</text>
+<text x="411" y="310" fill="#e2e8f0" text-anchor="end" font-weight="700">-6.7%</text>
+<rect x="272" y="330" width="348" height="26" fill="#f6465d"/>
+<text x="190" y="348" fill="#e2e8f0" text-anchor="end">Ciena</text>
+<text x="264" y="348" fill="#e2e8f0" text-anchor="end" font-weight="700">-11.6%</text>
+</svg>
