@@ -1,0 +1,40 @@
+<svg viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+<rect width="1000" height="520" fill="#0b1221"/>
+<text x="40" y="40" fill="#e2e8f0" font-size="22" font-weight="700">US index performance: Friday vs. the full week</text>
+<line x1="80" y1="100.8" x2="960" y2="100.8" stroke="#1e2d45" stroke-width="1"/>
+<text x="70" y="105.8" fill="#e2e8f0" font-size="14" text-anchor="end">1%</text>
+<line x1="80" y1="162.3" x2="960" y2="162.3" stroke="#64748b" stroke-width="1"/>
+<text x="70" y="167.3" fill="#e2e8f0" font-size="14" text-anchor="end">0%</text>
+<line x1="80" y1="223.8" x2="960" y2="223.8" stroke="#1e2d45" stroke-width="1"/>
+<text x="70" y="228.8" fill="#e2e8f0" font-size="14" text-anchor="end">-1%</text>
+<line x1="80" y1="285.4" x2="960" y2="285.4" stroke="#1e2d45" stroke-width="1"/>
+<text x="70" y="290.4" fill="#e2e8f0" font-size="14" text-anchor="end">-2%</text>
+<line x1="80" y1="346.9" x2="960" y2="346.9" stroke="#1e2d45" stroke-width="1"/>
+<text x="70" y="351.9" fill="#e2e8f0" font-size="14" text-anchor="end">-3%</text>
+<line x1="80" y1="408.5" x2="960" y2="408.5" stroke="#1e2d45" stroke-width="1"/>
+<text x="70" y="413.5" fill="#e2e8f0" font-size="14" text-anchor="end">-4%</text>
+<line x1="80" y1="470.0" x2="960" y2="470.0" stroke="#1e2d45" stroke-width="1"/>
+<text x="70" y="475.0" fill="#e2e8f0" font-size="14" text-anchor="end">-5%</text>
+<rect x="126.0" y="143.8" width="60" height="18.5" fill="#0ecb81"/>
+<text x="156.0" y="135.8" fill="#e2e8f0" font-size="16" font-weight="700" text-anchor="middle">+0.3%</text>
+<rect x="194.0" y="162.3" width="60" height="196.9" fill="#f5a623"/>
+<text x="224.0" y="379.2" fill="#e2e8f0" font-size="16" font-weight="700" text-anchor="middle">-3.2%</text>
+<text x="190.0" y="500" fill="#e2e8f0" font-size="16" text-anchor="middle">S&amp;P 500</text>
+<rect x="346.0" y="162.3" width="60" height="18.5" fill="#0ecb81"/>
+<text x="376.0" y="200.8" fill="#e2e8f0" font-size="16" font-weight="700" text-anchor="middle">-0.3%</text>
+<rect x="414.0" y="162.3" width="60" height="215.4" fill="#f5a623"/>
+<text x="444.0" y="397.7" fill="#e2e8f0" font-size="16" font-weight="700" text-anchor="middle">-3.5%</text>
+<text x="410.0" y="500" fill="#e2e8f0" font-size="16" text-anchor="middle">Dow</text>
+<rect x="566.0" y="94.6" width="60" height="67.7" fill="#0ecb81"/>
+<text x="596.0" y="86.6" fill="#e2e8f0" font-size="16" font-weight="700" text-anchor="middle">+1.1%</text>
+<rect x="634.0" y="162.3" width="60" height="153.8" fill="#f5a623"/>
+<text x="664.0" y="336.2" fill="#e2e8f0" font-size="16" font-weight="700" text-anchor="middle">-2.5%</text>
+<text x="630.0" y="500" fill="#e2e8f0" font-size="16" text-anchor="middle">Nasdaq Comp.</text>
+<rect x="786.0" y="162.3" width="60" height="18.5" fill="#0ecb81"/>
+<text x="816.0" y="200.8" fill="#e2e8f0" font-size="16" font-weight="700" text-anchor="middle">-0.3%</text>
+<rect x="854.0" y="162.3" width="60" height="283.1" fill="#f5a623"/>
+<text x="884.0" y="465.4" fill="#e2e8f0" font-size="16" font-weight="700" text-anchor="middle">-4.6%</text>
+<text x="850.0" y="500" fill="#e2e8f0" font-size="16" text-anchor="middle">Russell 2000</text>
+<rect x="700" y="22" width="14" height="14" fill="#0ecb81"/><text x="720" y="34" fill="#e2e8f0" font-size="14">Friday, Dec. 11</text>
+<rect x="830" y="22" width="14" height="14" fill="#f5a623"/><text x="850" y="34" fill="#e2e8f0" font-size="14">Week ended Dec. 11</text>
+</svg>
