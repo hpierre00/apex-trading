@@ -1,0 +1,16 @@
+<svg viewBox="0 0 900 468" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+  <rect width="900" height="468" fill="#0b1221"/>
+  <text x="40" y="50" fill="#f5a623" font-size="22" font-weight="700">US index moves, Tuesday December 15, 2026 close</text>
+  <text x="40" y="78" fill="#64748b" font-size="14">Daily change (%)</text>
+  <line x1="40" y1="110" x2="860" y2="110" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="40" y="102" fill="#64748b" font-size="13">0%</text>
+  <rect x="130" y="110" width="150" height="235" fill="#f6465d"/>
+  <rect x="375" y="110" width="150" height="188.5" fill="#f6465d"/>
+  <rect x="620" y="110" width="150" height="130.5" fill="#f6465d"/>
+  <text x="205" y="375" fill="#e2e8f0" font-size="24" font-weight="700" text-anchor="middle">-1.62%</text>
+  <text x="450" y="328" fill="#e2e8f0" font-size="24" font-weight="700" text-anchor="middle">-1.30%</text>
+  <text x="695" y="270" fill="#e2e8f0" font-size="24" font-weight="700" text-anchor="middle">-0.90%</text>
+  <text x="205" y="430" fill="#e2e8f0" font-size="18" text-anchor="middle">Dow</text>
+  <text x="450" y="430" fill="#e2e8f0" font-size="18" text-anchor="middle">S&amp;P 500</text>
+  <text x="695" y="430" fill="#e2e8f0" font-size="18" text-anchor="middle">Nasdaq Composite</text>
+</svg>
