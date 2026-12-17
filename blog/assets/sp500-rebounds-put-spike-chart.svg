@@ -1,0 +1,29 @@
+<svg viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+<rect width="1000" height="520" fill="#0b1221"/>
+<text x="50" y="36" fill="#e2e8f0" font-size="20">US index daily percent change, December 14 to 16, 2026</text>
+<rect x="50" y="48" width="14" height="14" fill="#f5a623"/><text x="70" y="60" fill="#e2e8f0" font-size="14">S&amp;P 500</text>
+<rect x="220" y="48" width="14" height="14" fill="#0ecb81"/><text x="240" y="60" fill="#e2e8f0" font-size="14">Nasdaq</text>
+<rect x="390" y="48" width="14" height="14" fill="#7dd3fc"/><text x="410" y="60" fill="#e2e8f0" font-size="14">Dow</text>
+<line x1="50" y1="260.0" x2="970" y2="260.0" stroke="#334155" stroke-width="1.5"/>
+<text x="200" y="490" fill="#e2e8f0" font-size="16" text-anchor="middle">Mon Dec 14</text>
+<rect x="95" y="260.0" width="64" height="109.2" fill="#f5a623"/>
+<text x="127" y="387.2" fill="#e2e8f0" font-size="14" text-anchor="middle">-1.15%</text>
+<rect x="165" y="260.0" width="64" height="112.1" fill="#0ecb81"/>
+<text x="197" y="390.1" fill="#e2e8f0" font-size="14" text-anchor="middle">-1.18%</text>
+<rect x="235" y="260.0" width="64" height="96.0" fill="#7dd3fc"/>
+<text x="267" y="373.9" fill="#e2e8f0" font-size="14" text-anchor="middle">-1.01%</text>
+<text x="500" y="490" fill="#e2e8f0" font-size="16" text-anchor="middle">Tue Dec 15</text>
+<rect x="395" y="260.0" width="64" height="123.5" fill="#f5a623"/>
+<text x="427" y="401.5" fill="#e2e8f0" font-size="14" text-anchor="middle">-1.30%</text>
+<rect x="465" y="260.0" width="64" height="82.7" fill="#0ecb81"/>
+<text x="497" y="360.6" fill="#e2e8f0" font-size="14" text-anchor="middle">-0.87%</text>
+<rect x="535" y="260.0" width="64" height="153.9" fill="#7dd3fc"/>
+<text x="567" y="431.9" fill="#e2e8f0" font-size="14" text-anchor="middle">-1.62%</text>
+<text x="800" y="490" fill="#e2e8f0" font-size="16" text-anchor="middle">Wed Dec 16</text>
+<rect x="695" y="148.9" width="64" height="111.1" fill="#f5a623"/>
+<text x="727" y="140.9" fill="#e2e8f0" font-size="14" text-anchor="middle">+1.17%</text>
+<rect x="765" y="119.4" width="64" height="140.6" fill="#0ecb81"/>
+<text x="797" y="111.4" fill="#e2e8f0" font-size="14" text-anchor="middle">+1.48%</text>
+<rect x="835" y="219.2" width="64" height="40.9" fill="#7dd3fc"/>
+<text x="867" y="211.2" fill="#e2e8f0" font-size="14" text-anchor="middle">+0.43%</text>
+</svg>
