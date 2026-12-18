@@ -1,0 +1,25 @@
+<svg viewBox="0 0 900 450" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+<rect width="900" height="450" fill="#0b1221"/>
+<text x="70" y="40" fill="#e2e8f0" font-size="18">Thursday, December 17, 2026: percent change at the close</text>
+<line x1="70" y1="380.0" x2="860" y2="380.0" stroke="#1e2d45"/><text x="60" y="384.0" fill="#e2e8f0" font-size="12" text-anchor="end">0%</text>
+<line x1="70" y1="268.5" x2="860" y2="268.5" stroke="#1e2d45"/><text x="60" y="272.5" fill="#e2e8f0" font-size="12" text-anchor="end">5%</text>
+<line x1="70" y1="156.9" x2="860" y2="156.9" stroke="#1e2d45"/><text x="60" y="160.9" fill="#e2e8f0" font-size="12" text-anchor="end">10%</text>
+<rect x="100.8" y="330.7" width="70" height="49.3" fill="#0ecb81" rx="3"/>
+<text x="135.8" y="322.7" fill="#e2e8f0" font-size="15" font-weight="700" text-anchor="middle">+2.21%</text>
+<text x="135.8" y="404" fill="#e2e8f0" font-size="13" text-anchor="middle">Dow</text>
+<rect x="232.5" y="308.8" width="70" height="71.2" fill="#0ecb81" rx="3"/>
+<text x="267.5" y="300.8" fill="#e2e8f0" font-size="15" font-weight="700" text-anchor="middle">+3.19%</text>
+<text x="267.5" y="404" fill="#e2e8f0" font-size="13" text-anchor="middle">S&amp;P 500</text>
+<rect x="364.2" y="287.6" width="70" height="92.4" fill="#0ecb81" rx="3"/>
+<text x="399.2" y="279.6" fill="#e2e8f0" font-size="15" font-weight="700" text-anchor="middle">+4.14%</text>
+<text x="399.2" y="404" fill="#e2e8f0" font-size="13" text-anchor="middle">Nasdaq Comp.</text>
+<rect x="495.8" y="282.1" width="70" height="97.9" fill="#0ecb81" rx="3"/>
+<text x="530.8" y="274.1" fill="#e2e8f0" font-size="15" font-weight="700" text-anchor="middle">+4.39%</text>
+<text x="530.8" y="404" fill="#e2e8f0" font-size="13" text-anchor="middle">Nasdaq 100</text>
+<rect x="627.5" y="121.2" width="70" height="258.8" fill="#f5a623" rx="3"/>
+<text x="662.5" y="113.2" fill="#e2e8f0" font-size="15" font-weight="700" text-anchor="middle">+11.60%</text>
+<text x="662.5" y="404" fill="#e2e8f0" font-size="13" text-anchor="middle">AMD</text>
+<rect x="759.2" y="117.9" width="70" height="262.1" fill="#f5a623" rx="3"/>
+<text x="794.2" y="109.9" fill="#e2e8f0" font-size="15" font-weight="700" text-anchor="middle">+11.75%</text>
+<text x="794.2" y="404" fill="#e2e8f0" font-size="13" text-anchor="middle">Nvidia</text>
+</svg>
