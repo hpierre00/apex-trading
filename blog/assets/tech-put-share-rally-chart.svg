@@ -1,0 +1,28 @@
+<svg viewBox="0 0 900 500" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+<rect width="900" height="500" fill="#0b1221"/>
+<text x="30" y="40" fill="#e2e8f0" font-size="20" font-weight="700">Technology sector: put share of options premium</text>
+<line x1="80" y1="420" x2="860" y2="420" stroke="#1e2d45"/>
+<line x1="80" y1="226" x2="860" y2="226" stroke="#e2e8f0" stroke-opacity="0.35" stroke-dasharray="6 5"/>
+<text x="860" y="220" fill="#e2e8f0" fill-opacity="0.6" font-size="12" text-anchor="end">50%</text>
+<rect x="110" y="183" width="130" height="237" fill="#f5a623"/>
+<text x="175" y="173" fill="#e2e8f0" font-size="24" font-weight="700" text-anchor="middle">61%</text>
+<text x="175" y="297" fill="#0b1221" font-size="13" font-weight="700" text-anchor="middle">put premium</text>
+<text x="175" y="315" fill="#0b1221" font-size="15" font-weight="700" text-anchor="middle">$639M</text>
+<text x="175" y="446" fill="#e2e8f0" font-size="14" text-anchor="middle">Tue Dec 15</text>
+<rect x="320" y="144" width="130" height="276" fill="#f5a623"/>
+<text x="385" y="134" fill="#e2e8f0" font-size="24" font-weight="700" text-anchor="middle">71%</text>
+<text x="385" y="278" fill="#0b1221" font-size="13" font-weight="700" text-anchor="middle">put premium</text>
+<text x="385" y="296" fill="#0b1221" font-size="15" font-weight="700" text-anchor="middle">$926M</text>
+<text x="385" y="446" fill="#e2e8f0" font-size="14" text-anchor="middle">Wed Dec 16</text>
+<rect x="529" y="128" width="130" height="292" fill="#f5a623"/>
+<text x="594" y="118" fill="#e2e8f0" font-size="24" font-weight="700" text-anchor="middle">75%</text>
+<text x="594" y="270" fill="#0b1221" font-size="13" font-weight="700" text-anchor="middle">put premium</text>
+<text x="594" y="288" fill="#0b1221" font-size="15" font-weight="700" text-anchor="middle">$2.04B</text>
+<text x="594" y="446" fill="#e2e8f0" font-size="14" text-anchor="middle">Thu Dec 17</text>
+<rect x="739" y="331" width="130" height="89" fill="#0ecb81"/>
+<text x="804" y="321" fill="#e2e8f0" font-size="24" font-weight="700" text-anchor="middle">23%</text>
+<text x="804" y="371" fill="#0b1221" font-size="13" font-weight="700" text-anchor="middle">put premium</text>
+<text x="804" y="389" fill="#0b1221" font-size="15" font-weight="700" text-anchor="middle">$1.06B</text>
+<text x="804" y="446" fill="#e2e8f0" font-size="14" text-anchor="middle">Fri Dec 18</text>
+<text x="30" y="485" fill="#64748b" font-size="12" font-weight="400">Source: InsiderFinance daily options flow newsletters, Dec 15, 17 and 18, 2026.</text>
+</svg>
