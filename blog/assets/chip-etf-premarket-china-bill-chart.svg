@@ -1,0 +1,15 @@
+<svg viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+<rect width="900" height="600" fill="#0b1221"/>
+<text x="30" y="40" fill="#e2e8f0" font-size="22" font-weight="700">Premarket change vs. Dec. 21 close, 8:01 to 8:02 a.m. ET</text>
+<text x="205" y="90" fill="#e2e8f0" font-size="17" text-anchor="end">Coherent</text><rect x="220" y="68" width="538" height="32" rx="3" fill="#f6465d"/><text x="766" y="90" fill="#e2e8f0" font-size="17">-8.27%</text>
+<text x="205" y="136" fill="#e2e8f0" font-size="17" text-anchor="end">Lam Research</text><rect x="220" y="114" width="472" height="32" rx="3" fill="#f6465d"/><text x="700" y="136" fill="#e2e8f0" font-size="17">-7.26%</text>
+<text x="205" y="182" fill="#e2e8f0" font-size="17" text-anchor="end">Marvell</text><rect x="220" y="160" width="431" height="32" rx="3" fill="#f6465d"/><text x="659" y="182" fill="#e2e8f0" font-size="17">-6.63%</text>
+<text x="205" y="228" fill="#e2e8f0" font-size="17" text-anchor="end">Applied Materials</text><rect x="220" y="206" width="408" height="32" rx="3" fill="#f6465d"/><text x="636" y="228" fill="#e2e8f0" font-size="17">-6.28%</text>
+<text x="205" y="274" fill="#e2e8f0" font-size="17" text-anchor="end">AMD</text><rect x="220" y="252" width="384" height="32" rx="3" fill="#f6465d"/><text x="612" y="274" fill="#e2e8f0" font-size="17">-5.91%</text>
+<text x="205" y="320" fill="#e2e8f0" font-size="17" text-anchor="end">Nvidia</text><rect x="220" y="298" width="342" height="32" rx="3" fill="#f6465d"/><text x="570" y="320" fill="#e2e8f0" font-size="17">-5.26%</text>
+<text x="205" y="366" fill="#e2e8f0" font-size="17" text-anchor="end">SMH (chip ETF)</text><rect x="220" y="344" width="332" height="32" rx="3" fill="#f5a623"/><text x="560" y="366" fill="#e2e8f0" font-size="17">-5.11%</text>
+<text x="205" y="412" fill="#e2e8f0" font-size="17" text-anchor="end">Micron</text><rect x="220" y="390" width="320" height="32" rx="3" fill="#f6465d"/><text x="548" y="412" fill="#e2e8f0" font-size="17">-4.92%</text>
+<text x="205" y="458" fill="#e2e8f0" font-size="17" text-anchor="end">Broadcom</text><rect x="220" y="436" width="265" height="32" rx="3" fill="#f6465d"/><text x="493" y="458" fill="#e2e8f0" font-size="17">-4.07%</text>
+<text x="205" y="504" fill="#e2e8f0" font-size="17" text-anchor="end">QQQ</text><rect x="220" y="482" width="101" height="32" rx="3" fill="#64748b"/><text x="329" y="504" fill="#e2e8f0" font-size="17">-1.56%</text>
+<text x="205" y="550" fill="#e2e8f0" font-size="17" text-anchor="end">SPY</text><rect x="220" y="528" width="37" height="32" rx="3" fill="#64748b"/><text x="265" y="550" fill="#e2e8f0" font-size="17">-0.57%</text>
+</svg>
