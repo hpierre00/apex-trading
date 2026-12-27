@@ -1,0 +1,26 @@
+<svg viewBox="0 0 1200 660" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+<rect width="1200" height="660" fill="#0b1221"/>
+<text x="40" y="52" fill="#f5a623" font-size="30" font-weight="700">Weekly change, December 18 to December 24, 2026</text>
+<line x1="800" y1="85" x2="800" y2="635" stroke="#64748b" stroke-width="2"/>
+<rect x="800" y="100" width="214" height="46" rx="3" fill="#0ecb81"/>
+<text x="40" y="131" fill="#e2e8f0" font-size="24">Dow</text>
+<text x="1026" y="131" fill="#e2e8f0" font-size="24" font-weight="700" text-anchor="start">+1.95%</text>
+<rect x="800" y="176" width="198" height="46" rx="3" fill="#0ecb81"/>
+<text x="40" y="207" fill="#e2e8f0" font-size="24">S&amp;P 500</text>
+<text x="1010" y="207" fill="#e2e8f0" font-size="24" font-weight="700" text-anchor="start">+1.8%</text>
+<rect x="800" y="252" width="187" height="46" rx="3" fill="#0ecb81"/>
+<text x="40" y="283" fill="#e2e8f0" font-size="24">S&amp;P equal weight</text>
+<text x="999" y="283" fill="#e2e8f0" font-size="24" font-weight="700" text-anchor="start">+1.7%</text>
+<rect x="800" y="328" width="132" height="46" rx="3" fill="#0ecb81"/>
+<text x="40" y="359" fill="#e2e8f0" font-size="24">Nasdaq Composite</text>
+<text x="944" y="359" fill="#e2e8f0" font-size="24" font-weight="700" text-anchor="start">+1.2%</text>
+<rect x="800" y="404" width="66" height="46" rx="3" fill="#0ecb81"/>
+<text x="40" y="435" fill="#e2e8f0" font-size="24">Nasdaq-100</text>
+<text x="878" y="435" fill="#e2e8f0" font-size="24" font-weight="700" text-anchor="start">+0.6%</text>
+<rect x="800" y="480" width="55" height="46" rx="3" fill="#0ecb81"/>
+<text x="40" y="511" fill="#e2e8f0" font-size="24">Russell 2000</text>
+<text x="867" y="511" fill="#e2e8f0" font-size="24" font-weight="700" text-anchor="start">+0.5%</text>
+<rect x="316" y="556" width="484" height="46" rx="3" fill="#f6465d"/>
+<text x="40" y="587" fill="#e2e8f0" font-size="24">Semiconductor (SOX)</text>
+<text x="812" y="587" fill="#e2e8f0" font-size="24" font-weight="700" text-anchor="start">-4.4%</text>
+</svg>
