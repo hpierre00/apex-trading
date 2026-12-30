@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" font-family="Arial, Helvetica, sans-serif">
+<rect width="1000" height="520" fill="#0b1221"/>
+<text x="40" y="52" font-size="26" font-weight="700" fill="#ffffff">Major Index Changes, December 30, 2026</text>
+<text x="40" y="80" font-size="15" fill="#64748b">Daily change versus week to date (percent). Source: Associated Press, CNBC.</text>
+<line x1="40" y1="150" x2="960" y2="150" stroke="#334155" stroke-width="1.5"/>
+<rect x="700" y="96" width="14" height="14" fill="#f6465d"/><text x="720" y="108" font-size="14" fill="#cbd5e1">Day</text>
+<rect x="780" y="96" width="14" height="14" fill="#f5a623"/><text x="800" y="108" font-size="14" fill="#cbd5e1">Week to date</text>
+<rect x="60" y="150" width="70" height="109.2" fill="#f6465d" rx="3"/>
+<text x="95.0" y="281.2" font-size="17" font-weight="700" fill="#e2e8f0" text-anchor="middle">-0.84%</text>
+<rect x="144" y="150" width="70" height="169.0" fill="#f5a623" rx="3"/>
+<text x="179.0" y="341.0" font-size="17" font-weight="700" fill="#e2e8f0" text-anchor="middle">-1.3%</text>
+<text x="137" y="136" font-size="18" font-weight="700" fill="#e2e8f0" text-anchor="middle">S&amp;P 500</text>
+<rect x="290" y="150" width="70" height="107.9" fill="#f6465d" rx="3"/>
+<text x="325.0" y="279.9" font-size="17" font-weight="700" fill="#e2e8f0" text-anchor="middle">-0.83%</text>
+<rect x="374" y="150" width="70" height="234.0" fill="#f5a623" rx="3"/>
+<text x="409.0" y="406.0" font-size="17" font-weight="700" fill="#e2e8f0" text-anchor="middle">-1.8%</text>
+<text x="367" y="136" font-size="18" font-weight="700" fill="#e2e8f0" text-anchor="middle">Nasdaq</text>
+<rect x="520" y="150" width="70" height="127.4" fill="#f6465d" rx="3"/>
+<text x="555.0" y="299.4" font-size="17" font-weight="700" fill="#e2e8f0" text-anchor="middle">-0.98%</text>
+<rect x="604" y="150" width="70" height="143.0" fill="#f5a623" rx="3"/>
+<text x="639.0" y="315.0" font-size="17" font-weight="700" fill="#e2e8f0" text-anchor="middle">-1.1%</text>
+<text x="597" y="136" font-size="18" font-weight="700" fill="#e2e8f0" text-anchor="middle">Dow</text>
+<rect x="750" y="150" width="70" height="195.0" fill="#f6465d" rx="3"/>
+<text x="785.0" y="367.0" font-size="17" font-weight="700" fill="#e2e8f0" text-anchor="middle">-1.5%</text>
+<rect x="834" y="150" width="70" height="273.0" fill="#f5a623" rx="3"/>
+<text x="869.0" y="445.0" font-size="17" font-weight="700" fill="#e2e8f0" text-anchor="middle">-2.1%</text>
+<text x="827" y="136" font-size="18" font-weight="700" fill="#e2e8f0" text-anchor="middle">Russell 2000</text>
+<text x="40" y="500" font-size="12" fill="#64748b">Daily S&amp;P 500, Nasdaq and Dow percentages computed from AP point changes; Russell 2000 and week-to-date as rounded by AP. Market commentary only.</text>
+</svg>
